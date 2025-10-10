@@ -24,11 +24,11 @@
 // =============================================================================
 
 // WiFi Configuration
-const char* WIFI_SSID = "YourWiFiName";        // Change to your WiFi SSID
-const char* WIFI_PASSWORD = "YourWiFiPassword";  // Change to your WiFi password
+const char* WIFI_SSID = "Long";        // Change to your WiFi SSID
+const char* WIFI_PASSWORD = "ductai123";  // Change to your WiFi password
 
 // MQTT Broker Configuration
-const char* MQTT_HOST = "192.168.1.10";        // Change to your MQTT broker IP
+const char* MQTT_HOST = "192.168.100.161";        // Change to your MQTT broker IP
 const int MQTT_PORT = 1883;
 const char* MQTT_USERNAME = "user1";           // Change to your MQTT username
 const char* MQTT_PASSWORD = "pass1";           // Change to your MQTT password
@@ -36,7 +36,7 @@ const char* MQTT_PASSWORD = "pass1";           // Change to your MQTT password
 // Device Configuration
 const char* DEVICE_ID = "esp32_demo_001";      // Unique device identifier
 const char* FIRMWARE_VERSION = "demo1-1.0.0";  // Firmware version
-const char* TOPIC_NS = "lab/room1";            // Topic namespace - match with app/web
+const char* TOPIC_NS = "demo/room1";            // Topic namespace - match with app/web
 
 // GPIO Pin Configuration - Adjust according to your ESP32-S3 board
 const int LIGHT_RELAY_PIN = 5;    // GPIO pin for light relay control

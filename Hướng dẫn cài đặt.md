@@ -92,3 +92,19 @@ const int mqtt_port = 1883;
 - Mở Serial Monitor để xem log WiFi + MQTT.
 - Nếu kết nối thành công, dữ liệu cảm biến từ ESP32 sẽ xuất hiện trên Web Dashboard và Flutter app.
 - Simulator có thể tắt đi vì đã dùng thiết bị thật. 
+
+cd web
+npx serve src
+
+
+flutter run -d edge -t lib/main_mqtt_web.dart
+
+
+Đổi IP để chạy được khi dùng wifi khác:
+- Vào main_mqtt_web.dart, chỉnh ip
+- Vào Index của Web, chỉnh ip
+- Vào chỉnh code của ESP32 thành IP đang dùng
+- Vào .env, chỉnh Ip để lưu dữ liệu
+chạy lệnh (bắt buộc)
+docker compose down
+docker compose up -d --build

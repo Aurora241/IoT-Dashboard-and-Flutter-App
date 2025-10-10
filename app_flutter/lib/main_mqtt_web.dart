@@ -67,7 +67,7 @@ class _IoTControllerPageState extends State<IoTControllerPage> {
 
   void _connectMQTT() {
     // MQTT configuration matching ESP32 simulator
-    const broker = 'wss://broker.hivemq.com:8884/mqtt';
+    const String broker = 'wss://broker.emqx.io:8084/mqtt';
     const topicNamespace = 'demo/room1';
     
     // Create MQTT client using JavaScript
